@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "blobik_example:block/ruby_block",
+    "side": "blobik_example:block/ruby_block",
+    "top": "blobik_example:block/ruby_block"
+  }
+}

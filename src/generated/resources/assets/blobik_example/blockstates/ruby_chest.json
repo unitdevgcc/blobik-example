@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "blobik_example:block/ruby_chest"
+    }
+  }
+}

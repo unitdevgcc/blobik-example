@@ -1,0 +1,12 @@
+{
+  "values": [
+    "blobik_example:ruby_ore",
+    "blobik_example:ruby_block",
+    "blobik_example:test_stone",
+    "blobik_example:custom_block",
+    "blobik_example:ruby_chest",
+    "blobik_example:ruby_stairs",
+    "blobik_example:ruby_slab",
+    "blobik_example:ruby_wall"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "blobik_example:item/ruby_pickaxe"
+  }
+}

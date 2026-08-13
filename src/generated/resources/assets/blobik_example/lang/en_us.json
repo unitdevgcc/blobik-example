@@ -1,0 +1,23 @@
+{
+  "block.blobik_example.custom_block": "Кастомный блок",
+  "block.blobik_example.ruby_block": "Рубиновый блок",
+  "block.blobik_example.ruby_chest": "Рубиновый сундук",
+  "block.blobik_example.ruby_ore": "Рубиновая руда",
+  "block.blobik_example.ruby_slab": "Рубиновая плита",
+  "block.blobik_example.ruby_stairs": "Рубиновая лестница",
+  "block.blobik_example.ruby_wall": "Рубиновая стена",
+  "block.blobik_example.test_stone": "Тестовый камень",
+  "container.blobik_example.ruby_chest": "Рубиновый сундук",
+  "item.blobik_example.ruby": "Рубин",
+  "item.blobik_example.ruby_apple": "Рубиновое яблоко",
+  "item.blobik_example.ruby_axe": "Рубиновый топор",
+  "item.blobik_example.ruby_boots": "Рубиновые ботинки",
+  "item.blobik_example.ruby_chestplate": "Рубиновый нагрудник",
+  "item.blobik_example.ruby_helmet": "Рубиновый шлем",
+  "item.blobik_example.ruby_leggings": "Рубиновые поножи",
+  "item.blobik_example.ruby_pickaxe": "Рубиновая кирка",
+  "item.blobik_example.ruby_staff": "Рубиновый посох",
+  "item.blobik_example.ruby_sword": "Рубиновый меч",
+  "item.blobik_example.test_teleport": "Телепортёр измерения",
+  "itemGroup.blobik_example": "Blobik Example"
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "blobik_example:block/custom_block"
+    },
+    "lit=true": {
+      "model": "blobik_example:block/custom_block_lit"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {"item": "minecraft:stick"},
+    "X": {"item": "blobik_example:ruby"}
+  },
+  "pattern": [
+    "X",
+    "X",
+    "#"
+  ],
+  "result": {
+    "id": "blobik_example:ruby_sword"
+  }
+}

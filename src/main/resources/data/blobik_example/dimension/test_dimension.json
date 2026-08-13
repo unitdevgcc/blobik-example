@@ -1,0 +1,11 @@
+{
+  "type": "blobik_example:test_type",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "blobik_example:test_noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "preset": "minecraft:overworld"
+    }
+  }
+}

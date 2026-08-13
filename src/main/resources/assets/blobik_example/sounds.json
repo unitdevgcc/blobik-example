@@ -1,0 +1,8 @@
+{
+  "ruby_equip": {
+    "subtitle": "subtitles.blobik_example.ruby_equip",
+    "sounds": [
+      "blobik_example:ruby_equip"
+    ]
+  }
+}

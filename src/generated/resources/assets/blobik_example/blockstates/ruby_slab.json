@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "blobik_example:block/ruby_slab"
+    },
+    "type=double": {
+      "model": "blobik_example:block/ruby_block"
+    },
+    "type=top": {
+      "model": "blobik_example:block/ruby_slab_top"
+    }
+  }
+}
